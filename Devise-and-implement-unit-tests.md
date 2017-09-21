@@ -6,15 +6,10 @@ Unit testing is the act of breaking down software into small pieces and subjecti
 * Reduces the amount of unexpected bugs resulting from changes in the codebase somewhere else, if a test is ran after a breaking change, it _should_ show any functions that haven't been adapted to the new changes.
 
 ##Unit Testing Frameworks
-| Language | Popular Framework |
-| ------------- | ------------ |
-| Java    | JUnit             |
-| PHP     | PHPUnit           |
-| Python  | PyUnit            |
-| C++     | Cpp Unit          |
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Language  | Popluar Frameowrk   |
+|---|---|
+| Java  | JUnit   |
+| PHP  | PHPUnit  |
+| Python  | PyUnit  |
+| C++  | CPPUnit  |
